@@ -21,4 +21,4 @@ When you find a block that has been highlighted as 'bugged' (has the flashing di
 #### Results:
 - If the newly placed block has it's normal texture, then you have confirmed that the bugged block is indeed bugged, and should be replaced
 
-- If the newly placed block also has the warning texture, this means the resourcepack is _probably*_ showing a false positive (ie the block doesn't actually have bad metadata)
+- If the newly placed block also has the warning texture, this means the resourcepack is _probably*_ showing a false positive (ie the block doesn't actually have bad metadata and can be kept as-is)
