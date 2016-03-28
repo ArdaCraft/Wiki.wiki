@@ -4,7 +4,7 @@
 ## About
 Minecraft 1.8 (and above) does not support 'extended' metadata values on blocks (commonly used by Conquest to add multiple texture options on a single block).
 
-When converting to 1.8 these blocks unfortunately get replaced by air, so it is important to fix them beforehand.
+When converting to 1.8, these blocks unfortunately get replaced by air, so it is important to fix them beforehand.
 
 The MetaSpotta pack highlights blocks with these 'bad' (or 'bugged') metadata values, so that they can be easily identified and replaced.
 
