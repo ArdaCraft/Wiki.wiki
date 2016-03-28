@@ -1,1 +1,1 @@
-* [Home](https://github.com/ArdaCraft/ACWiki/wiki)
+* [Plugins](https://github.com/ArdaCraft/ACWiki/wiki)
