@@ -1,1 +1,0 @@
-* [Plugins](https://github.com/ArdaCraft/ACWiki/wiki)
