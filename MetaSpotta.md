@@ -10,7 +10,7 @@ The MetaSpotta pack highlights blocks with these 'bad' (or 'bugged') metadata va
 
 **The pack may produce false positives, and highlight blocks that are not actually bugged.**
 
-## Confirming a 'bad' block meta:
+## Confirming a 'bad' block meta
 The MetaSpotta pack may not always be 100% correct.  
 When you find a block that has been highlighted as 'bugged' (has the flashing disco texture), you can confirm by doing the following:
 
