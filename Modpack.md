@@ -18,6 +18,9 @@ The ArdaCraft launcher is a custom Minecraft launcher that automatically downloa
 2. Run the launcher, log in, and select any optional mods you may wish to use
 3. Done
 
+#### Source
+The ArdaCraft launcher is an open-source fork of the SKLauncher that can be found [here](https://github.com/ArdaCraft/SKLauncher).
+
 Installer
 ====
 The ArdaCraft modpack installer adds a modded 'profile' to the regular Minecraft launcher.
@@ -29,6 +32,9 @@ The ArdaCraft modpack installer adds a modded 'profile' to the regular Minecraft
 1. First install [Forge](http://files.minecraftforge.net) - choose the recommended release for the version of minecraft you need
 2. Download and run the modpack installer
 3. Launch the Minecraft launcher and select the modpack profile before running the game
+
+#### Source
+The ArdaCraft modpack installer is an open-source project that can be found [here](https://github.com/ArdaCraft/Installer).
 
 Manual Install
 ====
