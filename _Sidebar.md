@@ -5,5 +5,5 @@
  - [Plugins](https://github.com/ArdaCraft/ACWiki/wiki/Mods-&-Plugins)
 - Resources
  - [MetaSpotta](https://github.com/ArdaCraft/ACWiki/wiki/MetaSpotta)
- - [ResourcePacks](http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack)
- - [Sponge Docs](https://docs.spongepowered.org/)
+ - [ResourcePacks](http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack "http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack")
+ - [Sponge Docs](https://docs.spongepowered.org/ "https://docs.spongepowered.org/")
