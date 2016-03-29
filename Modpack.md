@@ -5,6 +5,7 @@ There are a number of ways to install these:
 - via a [modpack installer](#Installer)
 - via a [modpack launcher](#Launcher)
 - by [manually creating a modded profile](#Manual-Install)
+
 Launcher
 ====
 The ArdaCraft launcher is a custom Minecraft launcher that automatically downloads and installs the mods required to join the ArdaCraft server.
