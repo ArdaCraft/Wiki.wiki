@@ -15,7 +15,7 @@ The MetaSpotta pack may not always be 100% correct.
 When you find a block that has been highlighted as 'bugged' (has the flashing disco texture), you can confirm by doing the following:
 
 #### Test:
-1. Find the block in your creative inventory and select it - _do not use 'pick block' (middle mouse button) as this sometimes copies the bugged metadata_
+1. Find the same type of block in your creative inventory - _do not use 'pick block' (middle mouse button) as this sometimes copies the bugged metadata_
 2. Try and place/position it to recreate the bugged block
 
 #### Results:
