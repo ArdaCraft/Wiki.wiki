@@ -32,7 +32,7 @@ The ArdaCraft modpack installer adds a modded 'profile' to the regular Minecraft
 
 Manual Install
 ====
-This is not the recommended way to install, but if you wish to manually install the ArdaCraft modpack, but you can do so by visiting the [latest release](https://github.com/ArdaCraft/modpack/releases/latest) page of the ArdaCraft modpack.
+This is not the recommended way to install, but if you wish to manually install the ArdaCraft modpack you can do so by visiting the [latest release](https://github.com/ArdaCraft/modpack/releases/latest) page of the ArdaCraft modpack.
 
 Here you can download the '**source code**' zip file, which contains the necessary mods and resources for the modpack.
 
